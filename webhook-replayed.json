@@ -1,0 +1,6 @@
+[
+  {"event_id": "demo_event_2", "kind": "refund", "operation_id": "demo_refund_1", "payment_id": "demo_payment_1", "amount_cents": 300},
+  {"event_id": "demo_event_1", "kind": "capture", "operation_id": "demo_capture_1", "payment_id": "demo_payment_1", "amount_cents": 1250},
+  {"event_id": "demo_event_1", "kind": "capture", "operation_id": "demo_capture_1", "payment_id": "demo_payment_1", "amount_cents": 1250},
+  {"event_id": "demo_event_3", "kind": "refund", "operation_id": "demo_refund_2", "payment_id": "demo_payment_1", "amount_cents": 250}
+]

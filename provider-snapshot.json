@@ -1,0 +1,7 @@
+[
+  {
+    "payment_id": "demo_payment_1",
+    "captures": {"demo_capture_1": 1250},
+    "refunds": {"demo_refund_1": 300, "demo_refund_2": 250}
+  }
+]
